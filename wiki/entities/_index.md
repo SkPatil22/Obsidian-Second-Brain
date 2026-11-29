@@ -2,7 +2,7 @@
 type: meta
 title: "Entities — Index"
 created: 2026-06-24
-updated: 2026-11-21
+updated: 2026-11-29
 tags: [meta, index, entity]
 ---
 
