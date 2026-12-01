@@ -12,6 +12,9 @@ Nightly librarian pass reports — one per day. Each pass implements the [[Inges
 
 See [[meta/conventions]] for the librarian mandate (linking policy, ingestion contract). Browse [[overview]] for current vault state. These nightly passes are the active execution of the Lint phase in [[Second Brain Roadmap]] — the living ledger that the vault's maintenance loop runs daily, and the proof that the [[Memex|Memex's open problem of who does the maintenance]] — posed by [[Vannevar Bush]] in 1945 — is solved.
 
+## 2026-12
+- [[meta/maintenance/2026-12-01]] — Obsidian footer→[[qmd]] + qmd footer→[[Obsidian]] (tool-pair bidirectional; "complementary, not competing"; 2 links, 2 files); Memex footer→[[Andrej Karpathy]] (Karpathy identifies the LLM as the Memex's missing piece; [[Vannevar Bush]] in footer since entity creation; Karpathy was the remaining lineage gap; 1 link, 1 file); IaL 118+→119+; bake warning → 129 days (3 links, 3 files)
+
 ## 2026-11
 - [[meta/maintenance/2026-11-30]] — qmd body+footer → [[travel/_index|Travel]] + [[recipes/_index|Recipes]] + [[people/_index|People]] (body-level gap: Obsidian enumerates domains individually; qmd used collective areas language; at Phase 4 qmd retrieves from all pages including travel/recipe/people; 3 links, 1 file); IaL 117+→118+; bake warning → 128 days
 - [[meta/maintenance/2026-11-29]] — entities/_index → [[projects/_index|Projects]] (bidirectional close: projects→entities existed; sources and concepts catalogs already carry projects link; entities was last knowledge-layer catalog without reverse direction; entities like qmd/Obsidian are project components in SBR; 1 link, 1 file); IaL 116+→117+; bake warning → 127 days
